@@ -181,8 +181,6 @@
 
 
 ## Search
-      
-### Viewing Follows
 
 * As a logged in user, I want to be able to view the results of my search keyword.
   * When I'm on the `/mainpage` page:
