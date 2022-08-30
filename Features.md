@@ -3,12 +3,12 @@ Klickr lets you discover your interested images and you can manage your own pict
 
 # Feature lists:
 
-### 1. New account creation, log in, log out, and guest/demo login
-* Users can sign up, log in, and log out.
-* Users can use a demo login to try the site.
-* Users can't use certain features without logging in (like posting characters and commenting on them).
-* Logged in users are directed to their profile page which displays their characters.
-* Logged out users are directed to a page displaying several recent character posts.
+### 1. User Signup and Login on Homepage.
+* Users can sign up for an account using their Email address.
+* Users can log in and log out from their accounts.
+* Logged in users will be directed to their own galleries.
+* Users cannot access to main features without log in.
+* Logged out users will be directed to the home page.
 
 ### 2. Hosting on Heroku
 
