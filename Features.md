@@ -31,10 +31,10 @@ Klickr lets you discover your interested images and you can manage your own pict
 * Users can update their comments.
 * Users can delete their comments.
 
+## Features to work in the future:
+
 ### 6. Search
 * Users can search their interested images in the database.
-
-## Features to work in the future:
 
 ### 7. Favorites
 * Users can add favorites.
