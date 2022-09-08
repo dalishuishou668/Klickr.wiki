@@ -43,20 +43,20 @@
 ### Create Images
 
 * As a logged in user, I want to be able to create new images.
-  * When I'm on the `/mainpage` page:
-    * I can create a new image.
+  * When I'm on the `/explore` page:
+    * I can create a new image by click the upload button in the right corner of the navbar.
       * So that I can share my images with my others.
 
 ### Viewing Images
 
 * As a logged in user, I want to be able to view a selection of the images from the database.
-  * When I'm on the `/mainpage` page:
-    * I can view the most recently posted images.
+  * When I'm on the `/explore` page:
+    * I can view all images.
       * So that I can read and interact with the thoughts.
 
 * As a logged in  user, I want to be able to view a specific image and its associated comments and favorites.
   * When I'm on the `/images/:id` page:
-    * I can view the content of the image, as well as the associated comments and favorites.
+    * I can view the content of the image, as well as the associated image descriptions.
       * So that I can read and interact with the thoughts and add my own comments and favorites.
 
 ### Updating Images
@@ -77,15 +77,15 @@
 ### Create Albums
 
 * As a logged in user, I want to be able to create new albums.
-  * When I'm on the `/your-albums` page:
-    * I can create a new album.
+  * When I'm on the `/yourpage` page:
+    * I can create a new album by navigating to 'your album' section and click on add new album button.
       
 
 ### Viewing Albums
 
 * As a logged in user, I want to be able to view all my albums.
-  * When I'm on the `/your-albums` page:
-    * I can view view all my albums.
+  * When I'm on the `/yourpage` page:
+    * I can view view all my albums by clicking the 'your album' button.
       
 
 * As a logged in  user, I want to be able to view a specific album and its associated images.
@@ -117,9 +117,9 @@
 
 ### Viewing Comments
 
-* As a logged in user, I want to be able to view my comments.
+* As a logged in user, I want to be able to view all comments of a single image.
   * When I'm on the `/images/:id` page:
-    * I can view view my comments.
+    * I can view view all comments.
       
 
 ### Updating Comments
@@ -135,8 +135,6 @@
     * I can click "Delete" to permanently delete a comment I have posted.
 
 ## Search
-
-### Create Comments
 
 * As a logged in user, I want to be able to search my interested images in the database.
   * When I'm on the `/searc` page:
