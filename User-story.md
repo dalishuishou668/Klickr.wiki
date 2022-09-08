@@ -134,12 +134,7 @@
   * When I'm on the `/imagess/:id` pages:
     * I can click "Delete" to permanently delete a comment I have posted.
 
-## Search
 
-* As a logged in user, I want to be able to search my interested images in the database.
-  * When I'm on the `/search` page:
-    * I can search by image content which I'm interested in.
-    * When I click an individual search result, it will direct me to that single image page.
       
 
 
