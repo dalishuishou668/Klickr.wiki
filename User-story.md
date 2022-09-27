@@ -170,7 +170,7 @@
 ### Viewing Follows
 
 * As a logged in user, I want to be able to view all my follows.
-  * When I'm on the `/your-follows` page:
+  * When I'm on the `/home` page:
     * I can view all my follows.
       
 
